@@ -315,6 +315,7 @@ Industry research on AI in sales.
 - [Outreach: Prospecting 2025](https://www.outreach.io/resources/research) — 54% of teams using AI for outbound emails
 - [Salesforce: State of Sales](https://www.salesforce.com/resources/research-reports/state-of-sales/) — 5,500+ sales professionals on AI agents and revenue strategy
 - [Seismic: State of AI in Enablement](https://www.seismic.com/resources/) — 82% of AI adopters increasing investment
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured CSV datasets with source URLs for AI agents and data pipelines.
 
 ## Academic Research
 
